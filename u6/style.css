@@ -1,0 +1,44 @@
+html{
+    border: #000 solid;
+    border-radius: 0.2rem;
+    padding: 0%;
+    margin: 0%;
+}
+
+nav{
+    display: flex;
+    
+    align-items: flex-end;
+    background-color: aquamarine;
+    justify-content: right;
+    padding-top: 0%;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    
+}
+.nav-link{
+    background-color: aqua;
+    border-radius: 8px;
+    border: solid #000;
+}
+main{
+    width:70%;
+    margin-inline: auto;
+}
+
+article{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+
+img{
+    max-width: 100%;
+    max-height: auto;
+    display: block;
+    
+}

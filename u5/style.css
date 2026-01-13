@@ -1,0 +1,31 @@
+html{
+    
+    border:0.5rem solid #000;
+}
+body{
+    background-color: turquoise;
+}
+nav{
+    display: flex;
+    align-items: flex-start;
+    justify-content:space-between;
+    background-color: yellow;
+}
+div{
+    display: flex;
+    list-style: none;
+    min-block-size: 20%;
+    max-block-size: 70%;
+   
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    
+}
+.nav-link{
+    background-color: aqua;
+    border-radius: 10%;
+    border: solid #000
+}
